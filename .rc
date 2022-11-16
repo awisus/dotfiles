@@ -1,0 +1,10 @@
+alias vi='nvim'
+alias vim='nvim'
+alias k='kubectl'
+
+if ! command -v godot > /dev/null ; then
+    alias godot='godot-4'
+fi
+if ! command -v pbcopy > /dev/null ; then
+    alias pbcopy='xsel -i --clipboard'
+fi
